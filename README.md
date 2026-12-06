@@ -1,4 +1,4 @@
-# IZ_PLANETA_MSC
+# PLANETA_MSC
 
 Мод Planeta (мопед) для My Summer Car (MSCLoader). Мультиплеєр через WreckMP.
 
